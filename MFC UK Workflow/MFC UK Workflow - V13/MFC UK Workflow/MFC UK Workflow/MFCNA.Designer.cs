@@ -330,6 +330,7 @@
             this.dataGridView1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.ReadOnly = true;
+            this.dataGridView1.RowHeadersWidth = 62;
             this.dataGridView1.RowTemplate.Height = 28;
             this.dataGridView1.Size = new System.Drawing.Size(1826, 295);
             this.dataGridView1.TabIndex = 10;
@@ -340,317 +341,407 @@
             // 
             this.txtTATMissCases.DataPropertyName = "TATMissCases";
             this.txtTATMissCases.HeaderText = "TATMissCases";
+            this.txtTATMissCases.MinimumWidth = 8;
             this.txtTATMissCases.Name = "txtTATMissCases";
             this.txtTATMissCases.ReadOnly = true;
             this.txtTATMissCases.Visible = false;
+            this.txtTATMissCases.Width = 150;
             // 
             // txtRequestID
             // 
             this.txtRequestID.DataPropertyName = "RequestID";
             this.txtRequestID.HeaderText = "RequestID";
+            this.txtRequestID.MinimumWidth = 8;
             this.txtRequestID.Name = "txtRequestID";
             this.txtRequestID.ReadOnly = true;
+            this.txtRequestID.Width = 150;
             // 
             // txtWorkType
             // 
             this.txtWorkType.DataPropertyName = "WorkType";
             this.txtWorkType.HeaderText = "WorkType";
+            this.txtWorkType.MinimumWidth = 8;
             this.txtWorkType.Name = "txtWorkType";
             this.txtWorkType.ReadOnly = true;
+            this.txtWorkType.Width = 150;
             // 
             // txtReceivedDate
             // 
             this.txtReceivedDate.DataPropertyName = "ReceivedDate";
             this.txtReceivedDate.HeaderText = "ReceivedDate";
+            this.txtReceivedDate.MinimumWidth = 8;
             this.txtReceivedDate.Name = "txtReceivedDate";
             this.txtReceivedDate.ReadOnly = true;
+            this.txtReceivedDate.Width = 150;
             // 
             // txtReceivedTime
             // 
             this.txtReceivedTime.DataPropertyName = "ReceivedTime";
             this.txtReceivedTime.HeaderText = "ReceivedTime";
+            this.txtReceivedTime.MinimumWidth = 8;
             this.txtReceivedTime.Name = "txtReceivedTime";
             this.txtReceivedTime.ReadOnly = true;
+            this.txtReceivedTime.Width = 150;
             // 
             // txtRequestorEmailAddress
             // 
             this.txtRequestorEmailAddress.DataPropertyName = "RequestorEmailAddress";
             this.txtRequestorEmailAddress.HeaderText = "RequestorEmailAddress";
+            this.txtRequestorEmailAddress.MinimumWidth = 8;
             this.txtRequestorEmailAddress.Name = "txtRequestorEmailAddress";
             this.txtRequestorEmailAddress.ReadOnly = true;
+            this.txtRequestorEmailAddress.Width = 150;
             // 
             // txtSegmentName
             // 
             this.txtSegmentName.DataPropertyName = "SegmentName";
             this.txtSegmentName.HeaderText = "SegmentName";
+            this.txtSegmentName.MinimumWidth = 8;
             this.txtSegmentName.Name = "txtSegmentName";
             this.txtSegmentName.ReadOnly = true;
+            this.txtSegmentName.Width = 150;
             // 
             // txtRequestorLocation
             // 
             this.txtRequestorLocation.DataPropertyName = "RequestorLocation";
             this.txtRequestorLocation.HeaderText = "RequestorLocation";
+            this.txtRequestorLocation.MinimumWidth = 8;
             this.txtRequestorLocation.Name = "txtRequestorLocation";
             this.txtRequestorLocation.ReadOnly = true;
+            this.txtRequestorLocation.Width = 150;
             // 
             // txtBusinessUnit
             // 
             this.txtBusinessUnit.DataPropertyName = "BusinessUnit";
             this.txtBusinessUnit.HeaderText = "BusinessUnit";
+            this.txtBusinessUnit.MinimumWidth = 8;
             this.txtBusinessUnit.Name = "txtBusinessUnit";
             this.txtBusinessUnit.ReadOnly = true;
+            this.txtBusinessUnit.Width = 150;
             // 
             // txtPartyName
             // 
             this.txtPartyName.DataPropertyName = "PartyName";
             this.txtPartyName.HeaderText = "PartyName";
+            this.txtPartyName.MinimumWidth = 8;
             this.txtPartyName.Name = "txtPartyName";
             this.txtPartyName.ReadOnly = true;
+            this.txtPartyName.Width = 150;
             // 
             // txtRequestStatus
             // 
             this.txtRequestStatus.DataPropertyName = "RequestStatus";
             this.txtRequestStatus.HeaderText = "RequestStatus";
+            this.txtRequestStatus.MinimumWidth = 8;
             this.txtRequestStatus.Name = "txtRequestStatus";
             this.txtRequestStatus.ReadOnly = true;
+            this.txtRequestStatus.Width = 150;
             // 
             // txtPartyLocation
             // 
             this.txtPartyLocation.DataPropertyName = "PartyLocation";
             this.txtPartyLocation.HeaderText = "PartyLocation";
+            this.txtPartyLocation.MinimumWidth = 8;
             this.txtPartyLocation.Name = "txtPartyLocation";
             this.txtPartyLocation.ReadOnly = true;
+            this.txtPartyLocation.Width = 150;
             // 
             // txtRoleType
             // 
             this.txtRoleType.DataPropertyName = "RoleType";
             this.txtRoleType.HeaderText = "RoleType";
+            this.txtRoleType.MinimumWidth = 8;
             this.txtRoleType.Name = "txtRoleType";
             this.txtRoleType.ReadOnly = true;
+            this.txtRoleType.Width = 150;
             // 
             // txtActivityType
             // 
             this.txtActivityType.DataPropertyName = "ActivityType";
             this.txtActivityType.HeaderText = "ActivityType";
+            this.txtActivityType.MinimumWidth = 8;
             this.txtActivityType.Name = "txtActivityType";
             this.txtActivityType.ReadOnly = true;
+            this.txtActivityType.Width = 150;
             // 
             // txtFirstCheckAssociateName
             // 
             this.txtFirstCheckAssociateName.DataPropertyName = "FirstCheckAssociateName";
             this.txtFirstCheckAssociateName.HeaderText = "FirstCheckAssociateName";
+            this.txtFirstCheckAssociateName.MinimumWidth = 8;
             this.txtFirstCheckAssociateName.Name = "txtFirstCheckAssociateName";
             this.txtFirstCheckAssociateName.ReadOnly = true;
+            this.txtFirstCheckAssociateName.Width = 150;
             // 
             // txtFirstCheckCompletionDate
             // 
             this.txtFirstCheckCompletionDate.DataPropertyName = "FirstCheckCompletionDate";
             this.txtFirstCheckCompletionDate.HeaderText = "FirstCheckCompletionDate";
+            this.txtFirstCheckCompletionDate.MinimumWidth = 8;
             this.txtFirstCheckCompletionDate.Name = "txtFirstCheckCompletionDate";
             this.txtFirstCheckCompletionDate.ReadOnly = true;
+            this.txtFirstCheckCompletionDate.Width = 150;
             // 
             // txtFirstCheckCompletionTime
             // 
             this.txtFirstCheckCompletionTime.DataPropertyName = "FirstCheckCompletionTime";
             this.txtFirstCheckCompletionTime.HeaderText = "FirstCheckCompletionTime";
+            this.txtFirstCheckCompletionTime.MinimumWidth = 8;
             this.txtFirstCheckCompletionTime.Name = "txtFirstCheckCompletionTime";
             this.txtFirstCheckCompletionTime.ReadOnly = true;
+            this.txtFirstCheckCompletionTime.Width = 150;
             // 
             // txtQueryRaisedDate
             // 
             this.txtQueryRaisedDate.DataPropertyName = "QueryRaisedDate";
             this.txtQueryRaisedDate.HeaderText = "QueryRaisedDate";
+            this.txtQueryRaisedDate.MinimumWidth = 8;
             this.txtQueryRaisedDate.Name = "txtQueryRaisedDate";
             this.txtQueryRaisedDate.ReadOnly = true;
+            this.txtQueryRaisedDate.Width = 150;
             // 
             // txtQueryRaisedTime
             // 
             this.txtQueryRaisedTime.DataPropertyName = "QueryRaisedTime";
             this.txtQueryRaisedTime.HeaderText = "QueryRaisedTime";
+            this.txtQueryRaisedTime.MinimumWidth = 8;
             this.txtQueryRaisedTime.Name = "txtQueryRaisedTime";
             this.txtQueryRaisedTime.ReadOnly = true;
+            this.txtQueryRaisedTime.Width = 150;
             // 
             // txtQueryCategory
             // 
             this.txtQueryCategory.DataPropertyName = "QueryCategory";
             this.txtQueryCategory.HeaderText = "QueryCategory";
+            this.txtQueryCategory.MinimumWidth = 8;
             this.txtQueryCategory.Name = "txtQueryCategory";
             this.txtQueryCategory.ReadOnly = true;
+            this.txtQueryCategory.Width = 150;
             // 
             // txtQueriedFor
             // 
             this.txtQueriedFor.DataPropertyName = "QueriedFor";
             this.txtQueriedFor.HeaderText = "QueriedFor";
+            this.txtQueriedFor.MinimumWidth = 8;
             this.txtQueriedFor.Name = "txtQueriedFor";
             this.txtQueriedFor.ReadOnly = true;
+            this.txtQueriedFor.Width = 150;
             // 
             // txtQueryRaisedBy
             // 
             this.txtQueryRaisedBy.DataPropertyName = "QueryRaisedBy";
             this.txtQueryRaisedBy.HeaderText = "QueryRaisedBy";
+            this.txtQueryRaisedBy.MinimumWidth = 8;
             this.txtQueryRaisedBy.Name = "txtQueryRaisedBy";
             this.txtQueryRaisedBy.ReadOnly = true;
+            this.txtQueryRaisedBy.Width = 150;
             // 
             // txtQueryResolvedDate
             // 
             this.txtQueryResolvedDate.DataPropertyName = "QueryResolvedDate";
             this.txtQueryResolvedDate.HeaderText = "QueryResolvedDate";
+            this.txtQueryResolvedDate.MinimumWidth = 8;
             this.txtQueryResolvedDate.Name = "txtQueryResolvedDate";
             this.txtQueryResolvedDate.ReadOnly = true;
+            this.txtQueryResolvedDate.Width = 150;
             // 
             // txtQueryResolvedTime
             // 
             this.txtQueryResolvedTime.DataPropertyName = "QueryResolvedTime";
             this.txtQueryResolvedTime.HeaderText = "QueryResolvedTime";
+            this.txtQueryResolvedTime.MinimumWidth = 8;
             this.txtQueryResolvedTime.Name = "txtQueryResolvedTime";
             this.txtQueryResolvedTime.ReadOnly = true;
+            this.txtQueryResolvedTime.Width = 150;
             // 
             // txtComments
             // 
             this.txtComments.DataPropertyName = "Comments";
             this.txtComments.HeaderText = "Comments";
+            this.txtComments.MinimumWidth = 8;
             this.txtComments.Name = "txtComments";
             this.txtComments.ReadOnly = true;
+            this.txtComments.Width = 150;
             // 
             // txtVolumes
             // 
             this.txtVolumes.DataPropertyName = "Volumes";
             this.txtVolumes.HeaderText = "Volumes";
+            this.txtVolumes.MinimumWidth = 8;
             this.txtVolumes.Name = "txtVolumes";
             this.txtVolumes.ReadOnly = true;
+            this.txtVolumes.Width = 150;
             // 
             // txtReQuery1Date
             // 
             this.txtReQuery1Date.DataPropertyName = "ReQuery1Date";
             this.txtReQuery1Date.HeaderText = "ReQuery1Date";
+            this.txtReQuery1Date.MinimumWidth = 8;
             this.txtReQuery1Date.Name = "txtReQuery1Date";
             this.txtReQuery1Date.ReadOnly = true;
+            this.txtReQuery1Date.Width = 150;
             // 
             // txtReQuery1Time
             // 
             this.txtReQuery1Time.DataPropertyName = "ReQuery1Time";
             this.txtReQuery1Time.HeaderText = "ReQuery1Time";
+            this.txtReQuery1Time.MinimumWidth = 8;
             this.txtReQuery1Time.Name = "txtReQuery1Time";
             this.txtReQuery1Time.ReadOnly = true;
+            this.txtReQuery1Time.Width = 150;
             // 
             // txtReQueryCategory1
             // 
             this.txtReQueryCategory1.DataPropertyName = "ReQueryCategory1";
             this.txtReQueryCategory1.HeaderText = "ReQueryCategory1";
+            this.txtReQueryCategory1.MinimumWidth = 8;
             this.txtReQueryCategory1.Name = "txtReQueryCategory1";
             this.txtReQueryCategory1.ReadOnly = true;
+            this.txtReQueryCategory1.Width = 150;
             // 
             // txtReQuery1_By
             // 
             this.txtReQuery1_By.DataPropertyName = "ReQuery1_By";
             this.txtReQuery1_By.HeaderText = "ReQuery1_By";
+            this.txtReQuery1_By.MinimumWidth = 8;
             this.txtReQuery1_By.Name = "txtReQuery1_By";
             this.txtReQuery1_By.ReadOnly = true;
+            this.txtReQuery1_By.Width = 150;
             // 
             // txtReQuery2Date
             // 
             this.txtReQuery2Date.DataPropertyName = "ReQuery2Date";
             this.txtReQuery2Date.HeaderText = "ReQuery2Date";
+            this.txtReQuery2Date.MinimumWidth = 8;
             this.txtReQuery2Date.Name = "txtReQuery2Date";
             this.txtReQuery2Date.ReadOnly = true;
+            this.txtReQuery2Date.Width = 150;
             // 
             // txtReQuery2Time
             // 
             this.txtReQuery2Time.DataPropertyName = "ReQuery2Time";
             this.txtReQuery2Time.HeaderText = "ReQuery2Time";
+            this.txtReQuery2Time.MinimumWidth = 8;
             this.txtReQuery2Time.Name = "txtReQuery2Time";
             this.txtReQuery2Time.ReadOnly = true;
+            this.txtReQuery2Time.Width = 150;
             // 
             // txtReQueryCategory2
             // 
             this.txtReQueryCategory2.DataPropertyName = "ReQueryCategory2";
             this.txtReQueryCategory2.HeaderText = "ReQueryCategory2";
+            this.txtReQueryCategory2.MinimumWidth = 8;
             this.txtReQueryCategory2.Name = "txtReQueryCategory2";
             this.txtReQueryCategory2.ReadOnly = true;
+            this.txtReQueryCategory2.Width = 150;
             // 
             // txtReQuery2_By
             // 
             this.txtReQuery2_By.DataPropertyName = "ReQuery2_By";
             this.txtReQuery2_By.HeaderText = "ReQuery2_By";
+            this.txtReQuery2_By.MinimumWidth = 8;
             this.txtReQuery2_By.Name = "txtReQuery2_By";
             this.txtReQuery2_By.ReadOnly = true;
+            this.txtReQuery2_By.Width = 150;
             // 
             // txtCategories_QC
             // 
             this.txtCategories_QC.DataPropertyName = "Categories_QC";
             this.txtCategories_QC.HeaderText = "Categories_QC";
+            this.txtCategories_QC.MinimumWidth = 8;
             this.txtCategories_QC.Name = "txtCategories_QC";
             this.txtCategories_QC.ReadOnly = true;
+            this.txtCategories_QC.Width = 150;
             // 
             // txtSubCategories_QC
             // 
             this.txtSubCategories_QC.DataPropertyName = "SubCategories_QC";
             this.txtSubCategories_QC.HeaderText = "SubCategories_QC";
+            this.txtSubCategories_QC.MinimumWidth = 8;
             this.txtSubCategories_QC.Name = "txtSubCategories_QC";
             this.txtSubCategories_QC.ReadOnly = true;
+            this.txtSubCategories_QC.Width = 150;
             // 
             // txtQCDoneBy
             // 
             this.txtQCDoneBy.DataPropertyName = "QCDoneBy";
             this.txtQCDoneBy.HeaderText = "QCDoneBy";
+            this.txtQCDoneBy.MinimumWidth = 8;
             this.txtQCDoneBy.Name = "txtQCDoneBy";
             this.txtQCDoneBy.ReadOnly = true;
+            this.txtQCDoneBy.Width = 150;
             // 
             // txtQCDate
             // 
             this.txtQCDate.DataPropertyName = "QCDate";
             this.txtQCDate.HeaderText = "QCDate";
+            this.txtQCDate.MinimumWidth = 8;
             this.txtQCDate.Name = "txtQCDate";
             this.txtQCDate.ReadOnly = true;
+            this.txtQCDate.Width = 150;
             // 
             // txtNewName_Address
             // 
             this.txtNewName_Address.DataPropertyName = "NewName_Address";
             this.txtNewName_Address.HeaderText = "NewName_Address";
+            this.txtNewName_Address.MinimumWidth = 8;
             this.txtNewName_Address.Name = "txtNewName_Address";
             this.txtNewName_Address.ReadOnly = true;
+            this.txtNewName_Address.Width = 150;
             // 
             // txtVersionScreeningCounts
             // 
             this.txtVersionScreeningCounts.DataPropertyName = "VersionScreeningCounts";
             this.txtVersionScreeningCounts.HeaderText = "VersionScreeningCounts";
+            this.txtVersionScreeningCounts.MinimumWidth = 8;
             this.txtVersionScreeningCounts.Name = "txtVersionScreeningCounts";
             this.txtVersionScreeningCounts.ReadOnly = true;
+            this.txtVersionScreeningCounts.Width = 150;
             // 
             // txtDNBInvestigation_Required
             // 
             this.txtDNBInvestigation_Required.DataPropertyName = "DNBInvestigation_Required";
             this.txtDNBInvestigation_Required.HeaderText = "DNBInvestigation_Required";
+            this.txtDNBInvestigation_Required.MinimumWidth = 8;
             this.txtDNBInvestigation_Required.Name = "txtDNBInvestigation_Required";
             this.txtDNBInvestigation_Required.ReadOnly = true;
+            this.txtDNBInvestigation_Required.Width = 150;
             // 
             // txtDNBInvestigation_Ref
             // 
             this.txtDNBInvestigation_Ref.DataPropertyName = "DNBInvestigation_Ref";
             this.txtDNBInvestigation_Ref.HeaderText = "DNBInvestigation_Ref";
+            this.txtDNBInvestigation_Ref.MinimumWidth = 8;
             this.txtDNBInvestigation_Ref.Name = "txtDNBInvestigation_Ref";
             this.txtDNBInvestigation_Ref.ReadOnly = true;
+            this.txtDNBInvestigation_Ref.Width = 150;
             // 
             // txtReportReceivedDate
             // 
             this.txtReportReceivedDate.DataPropertyName = "ReportReceivedDate";
             this.txtReportReceivedDate.HeaderText = "ReportReceivedDate";
+            this.txtReportReceivedDate.MinimumWidth = 8;
             this.txtReportReceivedDate.Name = "txtReportReceivedDate";
             this.txtReportReceivedDate.ReadOnly = true;
+            this.txtReportReceivedDate.Width = 150;
             // 
             // txtReportStatus
             // 
             this.txtReportStatus.DataPropertyName = "ReportStatus";
             this.txtReportStatus.HeaderText = "ReportStatus";
+            this.txtReportStatus.MinimumWidth = 8;
             this.txtReportStatus.Name = "txtReportStatus";
             this.txtReportStatus.ReadOnly = true;
+            this.txtReportStatus.Width = 150;
             // 
             // txtReason
             // 
             this.txtReason.DataPropertyName = "Reason";
             this.txtReason.HeaderText = "Reason";
+            this.txtReason.MinimumWidth = 8;
             this.txtReason.Name = "txtReason";
             this.txtReason.ReadOnly = true;
+            this.txtReason.Width = 150;
             // 
             // label12
             // 
